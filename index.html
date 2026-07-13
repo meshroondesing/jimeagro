@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <link rel="icon" type="image/svg+xml" href="favicon_v=2.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Cal+Sans&amp;family=Poppins:wght@400;500;600;700&display=swap" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Soluciones agrícolas basadas en evaluación en campo y acompañamiento técnico." />
+  <meta name="generator" content="Astro v6.1.6" />
+  <title>JIMEAGROS - Nutrición agrícola</title>
+  <link rel="stylesheet" href="_astro/index@_@astro.CyYQOZfs.css" />
+  <style>
+    .whatsapp-float[data-astro-cid-56e6ajss] {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 4.25rem;
+      height: 4.25rem;
+      border-radius: 50%;
+      background: #25d366;
+      box-shadow: 0 4px 12px #00000026;
+      transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+    }
+
+    .whatsapp-float[data-astro-cid-56e6ajss]:hover {
+      transform: scale(1.08);
+      box-shadow: 0 6px 16px #0003;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .whatsapp-float[data-astro-cid-56e6ajss] {
+        transition: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .whatsapp-float[data-astro-cid-56e6ajss] {
+        bottom: 1rem;
+        right: 1rem;
+        width: 3.5rem;
+        height: 3.5rem;
+      }
+
+      .whatsapp-float[data-astro-cid-56e6ajss] img[data-astro-cid-56e6ajss] {
+        width: 26px;
+        height: 26px;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="_astro/BaseLayout.Bp7LUHgX.css" />
+</head>
+
+<body class="min-h-screen bg-white text-neutral-950 antialiased">
+  <header
+    class="js-site-header fixed inset-x-0 top-0 z-[100] transition-[background-color,box-shadow] duration-300 ease-out">
+    <nav
+      class="mx-auto flex w-full max-w-[112rem] items-center justify-between gap-4 px-5 py-4 sm:px-8 sm:py-4 md:px-10 lg:px-16 lg:py-4 xl:px-24">
+      <a href="index.html" class="shrink-0" aria-label="Jimeagros inicio">
+        <img src="jimeagros_svg.svg" alt="Jimeagros" width="160" height="65"
+          class="h-auto w-[6.75rem] transition-transform duration-300 ease-out hover:scale-[1.02] sm:w-[7.5rem] md:w-[8.35rem] lg:w-[7.05rem] xl:w-[8rem]" />
+      </a>
+      <div class="hidden items-center gap-6 lg:flex xl:gap-7">
+        <div class="flex items-center gap-5 xl:gap-6">
+          <a href="index.html"
+            class="font-display text-[0.8rem] font-medium uppercase leading-none text-white transition-colors duration-200 ease-out hover:text-white/78 xl:text-[0.9rem]">
+            Inicio </a><a href="productos/index.html"
+            class="font-display text-[0.8rem] font-medium uppercase leading-none text-white transition-colors duration-200 ease-out hover:text-white/78 xl:text-[0.9rem]">
+            Productos </a><a href="nosotros/index.html"
+            class="font-display text-[0.8rem] font-medium uppercase leading-none text-white transition-colors duration-200 ease-out hover:text-white/78 xl:text-[0.9rem]">
+            Nosotros </a><a href="contacto/index.html"
+            class="font-display text-[0.8rem] font-medium uppercase leading-none text-white transition-colors duration-200 ease-out hover:text-white/78 xl:text-[0.9rem]">
+            Ubicación y Contacto
+          </a>
+        </div>
+        <a href="construccion/index.html"
+          class="js-nav-cta inline-flex min-h-8 items-center justify-center rounded bg-brand px-5 font-display text-[0.8rem] font-medium uppercase leading-none text-white shadow-sm transition duration-200 ease-out hover:-translate-y-0.5 hover:bg-brand-dark xl:px-6 xl:text-[0.9rem]">
+          Recibir asesoría
+        </a>
+      </div>
+      <div class="flex items-center gap-3 sm:gap-4 md:gap-6 lg:hidden">
+        <a href="construccion/index.html"
+          class="js-nav-cta inline-flex min-h-10 items-center justify-center rounded-lg bg-brand px-4 font-display text-[0.88rem] font-medium uppercase leading-none text-white shadow-sm transition duration-200 ease-out hover:-translate-y-0.5 hover:bg-brand-dark sm:px-5 sm:text-[0.9rem] md:min-h-11 md:rounded-[0.65rem] md:px-5 md:text-base">
+          Recibir asesoría
+        </a>
+        <button type="button"
+          class="js-menu-toggle group inline-flex size-10 flex-col items-center justify-center gap-1.5 rounded-md transition duration-200 ease-out hover:scale-105 hover:bg-white/10 sm:size-11"
+          aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span
+            class="js-menu-line block h-0.5 w-8 rounded-full bg-white transition duration-300 ease-out sm:w-9"></span>
+          <span
+            class="js-menu-line block h-0.5 w-8 rounded-full bg-white transition duration-300 ease-out sm:w-9"></span>
+          <span
+            class="js-menu-line block h-0.5 w-8 rounded-full bg-white transition duration-300 ease-out sm:w-9"></span>
+        </button>
+      </div>
+    </nav>
+    <div id="mobile-menu"
+      class="js-mobile-menu pointer-events-none max-h-0 w-full overflow-hidden border-y border-white/12 bg-brand/98 px-5 opacity-0 shadow-2xl transition-[max-height,opacity] duration-300 ease-out sm:px-8 md:px-10 lg:hidden">
+      <div class="mx-auto flex max-w-[112rem] flex-col gap-1 py-5">
+        <a href="index.html"
+          class="js-mobile-link translate-y-2 rounded-md px-2 py-3.5 font-display text-lg font-medium uppercase leading-none text-white opacity-0 transition duration-200 ease-out hover:bg-white/10 hover:px-3 md:text-xl"
+          style="transition-delay: 0ms">
+          Inicio </a><a href="productos/index.html"
+          class="js-mobile-link translate-y-2 rounded-md px-2 py-3.5 font-display text-lg font-medium uppercase leading-none text-white opacity-0 transition duration-200 ease-out hover:bg-white/10 hover:px-3 md:text-xl"
+          style="transition-delay: 35ms">
+          Productos </a><a href="nosotros/index.html"
+          class="js-mobile-link translate-y-2 rounded-md px-2 py-3.5 font-display text-lg font-medium uppercase leading-none text-white opacity-0 transition duration-200 ease-out hover:bg-white/10 hover:px-3 md:text-xl"
+          style="transition-delay: 70ms">
+          Nosotros </a><a href="contacto/index.html"
+          class="js-mobile-link translate-y-2 rounded-md px-2 py-3.5 font-display text-lg font-medium uppercase leading-none text-white opacity-0 transition duration-200 ease-out hover:bg-white/10 hover:px-3 md:text-xl"
+          style="transition-delay: 105ms">
+          Ubicación y Contacto
+        </a>
+        <a href="construccion/index.html"
+          class="js-mobile-link mt-3 inline-flex min-h-11 translate-y-2 items-center justify-center rounded-md bg-white px-5 font-display text-base font-medium uppercase leading-none text-brand opacity-0 transition duration-200 ease-out hover:-translate-y-0.5 hover:bg-white/90 md:min-h-12 md:text-lg"
+          style="transition-delay: 140ms">
+          Recibir asesoría
+        </a>
+      </div>
+    </div>
+  </header>
+  <script type="module">
+    const o = document.querySelector(".js-menu-toggle"),
+      c = document.querySelector(".js-site-header"),
+      L = document.querySelectorAll(".js-nav-cta"),
+      s = document.querySelector(".js-mobile-menu"),
+      g = document.querySelectorAll(".js-mobile-link"),
+      l = document.querySelectorAll(".js-menu-line");
+    let r = !1,
+      a = !1;
+    const i = () => {
+      const t = r || a;
+      (c?.classList.toggle("bg-brand", t),
+        c?.classList.toggle("shadow-[0_14px_34px_rgba(0,0,0,0.18)]", t),
+        L.forEach((e) => {
+          (e.classList.toggle("bg-white", t),
+            e.classList.toggle("text-brand", t),
+            e.classList.toggle("hover:bg-white/90", t),
+            e.classList.toggle("bg-brand", !t),
+            e.classList.toggle("text-white", !t),
+            e.classList.toggle("hover:bg-brand-dark", !t));
+        }));
+    },
+      n = (t) => {
+        ((r = t),
+          s?.classList.toggle("max-h-0", !t),
+          s?.classList.toggle("opacity-0", !t),
+          s?.classList.toggle("pointer-events-none", !t),
+          s?.classList.toggle("max-h-96", t),
+          s?.classList.toggle("opacity-100", t),
+          s?.classList.toggle("pointer-events-auto", t),
+          g.forEach((e) => {
+            (e.classList.toggle("opacity-100", t),
+              e.classList.toggle("translate-y-0", t),
+              e.classList.toggle("opacity-0", !t),
+              e.classList.toggle("translate-y-2", !t));
+          }),
+          l[0]?.classList.toggle("translate-y-2.5", t),
+          l[0]?.classList.toggle("rotate-45", t),
+          l[1]?.classList.toggle("opacity-0", t),
+          l[1]?.classList.toggle("scale-x-0", t),
+          l[2]?.classList.toggle("-translate-y-2.5", t),
+          l[2]?.classList.toggle("-rotate-45", t),
+          o?.setAttribute("aria-expanded", String(t)),
+          o?.setAttribute("aria-label", t ? "Cerrar menu" : "Abrir menu"),
+          i());
+      },
+      u = () => {
+        n(!1);
+      };
+    o?.addEventListener("click", () => {
+      const t = o.getAttribute("aria-expanded") === "true";
+      n(!t);
+    });
+    g.forEach((t) => t.addEventListener("click", u));
+    const d = () => {
+      const t = window.scrollY > 96;
+      t !== a && ((a = t), i());
+    };
+    d();
+    window.addEventListener("scroll", d, { passive: !0 });
+  </script>
+  <a href="https://api.whatsapp.com/send/?phone=593982872121&amp;text&amp;type=phone_number&app_absent=0"
+    target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" class="whatsapp-float"
+    data-astro-cid-56e6ajss="">
+    <img src="assets/icons/whatsapp-icon.svg" alt="" width="32" height="32" data-astro-cid-56e6ajss="" />
+  </a>
+  <main>
+    <section
+      class="relative isolate h-[76svh] min-h-[560px] overflow-hidden bg-neutral-900 sm:h-[72svh] sm:min-h-[580px] md:h-[82svh] md:min-h-[620px] lg:h-[90vh] lg:min-h-[620px] lg:max-h-[790px]"
+      data-astro-cid-74yslsmo="">
+      <video class="absolute inset-0 -z-30 h-full w-full object-cover" autoplay="" muted="" loop="" playsinline=""
+        preload="metadata" poster="/assets/images/hero-bg.webp" aria-hidden="true" data-astro-cid-74yslsmo="">
+        <source src="assets/videos/home_bg_hero.webm" type="video/webm" data-astro-cid-74yslsmo="" />
+      </video>
+      <div
+        class="absolute inset-0 -z-20 bg-[linear-gradient(180deg,rgba(0,0,0,0.18)_0%,rgba(0,0,0,0.22)_34%,rgba(0,0,0,0.72)_100%)]"
+        aria-hidden="true" data-astro-cid-74yslsmo=""></div>
+      <div class="absolute inset-0 -z-20 bg-black/20" aria-hidden="true" data-astro-cid-74yslsmo=""></div>
+      <div
+        class="mx-auto flex h-full min-h-[560px] w-full max-w-[112rem] items-center justify-center px-5 pb-8 pt-28 text-center sm:min-h-[580px] sm:px-8 sm:pt-32 md:min-h-[620px] md:px-10 md:pt-40 lg:min-h-0 lg:px-16 lg:pb-10 lg:pt-28 xl:px-24"
+        data-astro-cid-74yslsmo="">
+        <div class="z-10 mx-auto max-w-[42rem] sm:max-w-[55rem] lg:max-w-[49rem] xl:max-w-[54rem]"
+          data-astro-cid-74yslsmo="">
+          <h1
+            class="font-display text-[clamp(1.82rem,8.2vw,2.45rem)] font-medium leading-[1.2] text-white sm:text-[clamp(2.1rem,5.2vw,2.8rem)] md:text-[clamp(2.35rem,4.6vw,3.05rem)] lg:text-[clamp(2.95rem,4.05vw,4rem)] lg:leading-[1.27]"
+            data-astro-cid-74yslsmo="">
+            <span class="block" data-astro-cid-74yslsmo="">Tu aliado técnico</span>
+            <span class="hidden md:block" data-astro-cid-74yslsmo="">en nutrición agrícola para</span>
+            <span class="hidden md:block" data-astro-cid-74yslsmo="">
+              cultivos más
+              <span class="js-hero-word hero-word" data-astro-cid-74yslsmo="">productivos</span>
+            </span>
+            <span class="block md:hidden" data-astro-cid-74yslsmo="">en nutrición agrícola</span>
+            <span class="block md:hidden" data-astro-cid-74yslsmo="">para cultivos más</span>
+            <span class="block md:hidden" data-astro-cid-74yslsmo="">
+              <span class="js-hero-word hero-word" data-astro-cid-74yslsmo="">productivos</span>
+            </span>
+          </h1>
+          <div
+            class="mx-auto mt-6 h-[2px] w-full max-w-[15rem] bg-white sm:mt-7 sm:max-w-[22rem] md:max-w-[26rem] lg:mt-5 lg:h-px lg:max-w-[22rem]"
+            data-astro-cid-74yslsmo=""></div>
+          <p class="mx-auto mt-6 max-w-[35rem] font-sans text-[clamp(0.98rem,4.2vw,1.2rem)] font-normal leading-[1.45] text-white sm:mt-7 sm:max-w-[38rem] sm:text-[clamp(1.1rem,2.9vw,1.42rem)] sm:leading-[1.42] md:max-w-[42rem] md:text-[1.5rem] lg:mt-5 lg:max-w-[42rem] lg:text-[1.32rem] lg:leading-[1.5] xl:text-[1.45rem]"
+            data-astro-cid-74yslsmo="">
+            Soluciones agrícolas basadas en evaluación en campo y
+            acompañamiento técnico para mejorar el manejo y los resultados del
+            cultivo.
+          </p>
+          <div class="mt-8 flex flex-row flex-wrap items-center justify-center gap-3 sm:mt-10 sm:gap-4 lg:mt-8"
+            data-astro-cid-74yslsmo="">
+            <a href="construccion/index.html"
+              class="inline-flex min-h-12 items-center justify-center rounded-lg bg-brand px-5 font-display text-[1rem] font-medium uppercase leading-none text-white transition duration-200 ease-out hover:-translate-y-0.5 hover:bg-brand-dark sm:min-h-[3.25rem] sm:rounded-[0.65rem] sm:px-6 sm:text-[1.12rem] md:min-h-14 md:px-7 md:text-[1.2rem] lg:min-h-12 lg:rounded-md lg:px-5 lg:text-base">
+              Recibir asesoría
+            </a>
+            <a href="productos/index.html"
+              class="inline-flex min-h-12 items-center justify-center rounded-lg bg-white px-5 font-display text-[1rem] font-medium uppercase leading-none text-brand transition duration-200 ease-out hover:-translate-y-0.5 hover:bg-white/90 sm:min-h-[3.25rem] sm:rounded-[0.65rem] sm:px-6 sm:text-[1.12rem] md:min-h-14 md:px-7 md:text-[1.2rem] lg:min-h-12 lg:rounded-md lg:px-5 lg:text-base">
+              Ver productos
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script type="module">
+      const n = [
+        "productivos",
+        "eficientes",
+        "rentables",
+        "sostenibles",
+        "saludables",
+        "equilibrados",
+        "consistentes",
+      ],
+        c = document.querySelectorAll(".js-hero-word"),
+        l = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (c.length > 0 && !l) {
+        let t = 0,
+          e = n[t].length,
+          o = !0;
+        const r = (i) => {
+          c.forEach((s) => {
+            s.textContent = i;
+          });
+        },
+          d = () => {
+            const i = n[t];
+            if (o)
+              ((e -= 1),
+                r(i.slice(0, Math.max(e, 0))),
+                e <= 0 && ((o = !1), (t = (t + 1) % n.length)));
+            else {
+              const s = n[t];
+              if (((e += 1), r(s.slice(0, e)), e >= s.length)) {
+                ((o = !0), window.setTimeout(d, 2200));
+                return;
+              }
+            }
+            window.setTimeout(d, o ? 34 : 58);
+          };
+        window.setTimeout(d, 2200);
+      }
+    </script>
+    <section id="productos" class="bg-[#F4F6F8]" data-astro-cid-grt2k22x="">
+      <div class="js-product-marquee product-marquee" aria-label="Productos Jimeagros" data-astro-cid-grt2k22x="">
+        <div class="js-product-marquee-track product-marquee__track" data-astro-cid-grt2k22x="">
+          <article class="product-marquee__card" data-product-name="JIME ALGAS" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIME-ALGAS.webp" alt="JIME ALGAS" width="640" height="640"
+              class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIME BORO" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIME-BORO.webp" alt="JIME BORO" width="640" height="640"
+              class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIME CALCIO" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIME-CALCIO.webp" alt="JIME CALCIO" width="640" height="640"
+              class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIME HUMIX" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIME-HUMIX.webp" alt="JIME HUMIX" width="640" height="640"
+              class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIME MAGNESIO" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIME-MAGNESIO.webp" alt="JIME MAGNESIO" width="640" height="640"
+              class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIME POTASIO" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIME-POTASIO.webp" alt="JIME POTASIO" width="640" height="640"
+              class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIME RAIZ" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIME-RAIZ.webp" alt="JIME RAIZ" width="640" height="640"
+              class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIME SILICIO" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIME-SILICIO.webp" alt="JIME SILICIO" width="640" height="640"
+              class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIME ZINC" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIME-ZINC.webp" alt="JIME ZINC" width="640" height="640"
+              class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIMEAGROS BLACKORGANIC" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIMEAGROS%20BLACKORGANIC.webp" alt="JIMEAGROS BLACKORGANIC"
+              width="640" height="640" class="product-marquee__image" loading="lazy" decoding="async"
+              data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIMEAGROS FERTIL" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIMEAGROS-FERTIL.webp" alt="JIMEAGROS FERTIL" width="640"
+              height="640" class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIME ALGAS" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIME-ALGAS.webp" alt="JIME ALGAS" width="640" height="640"
+              class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIME BORO" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIME-BORO.webp" alt="JIME BORO" width="640" height="640"
+              class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIME CALCIO" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIME-CALCIO.webp" alt="JIME CALCIO" width="640" height="640"
+              class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIME HUMIX" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIME-HUMIX.webp" alt="JIME HUMIX" width="640" height="640"
+              class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIME MAGNESIO" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIME-MAGNESIO.webp" alt="JIME MAGNESIO" width="640" height="640"
+              class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIME POTASIO" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIME-POTASIO.webp" alt="JIME POTASIO" width="640" height="640"
+              class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIME RAIZ" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIME-RAIZ.webp" alt="JIME RAIZ" width="640" height="640"
+              class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIME SILICIO" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIME-SILICIO.webp" alt="JIME SILICIO" width="640" height="640"
+              class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIME ZINC" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIME-ZINC.webp" alt="JIME ZINC" width="640" height="640"
+              class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIMEAGROS BLACKORGANIC" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIMEAGROS%20BLACKORGANIC.webp" alt="JIMEAGROS BLACKORGANIC"
+              width="640" height="640" class="product-marquee__image" loading="lazy" decoding="async"
+              data-astro-cid-grt2k22x="" />
+          </article>
+          <article class="product-marquee__card" data-product-name="JIMEAGROS FERTIL" data-astro-cid-grt2k22x="">
+            <img src="assets/images/products-optimized/JIMEAGROS-FERTIL.webp" alt="JIMEAGROS FERTIL" width="640"
+              height="640" class="product-marquee__image" loading="lazy" decoding="async" data-astro-cid-grt2k22x="" />
+          </article>
+        </div>
+      </div>
+      <div class="js-product-tooltip product-marquee__tooltip" aria-hidden="true" data-astro-cid-grt2k22x=""></div>
+    </section>
+    <script type="module">
+      const o = document.querySelector(".js-product-marquee"),
+        s = document.querySelector(".js-product-marquee-track"),
+        r = document.querySelector(".js-product-tooltip"),
+        q = window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+        E = window.matchMedia("(min-width: 1024px)");
+      if (o && r && E.matches) {
+        const t = (e) => {
+          r.style.transform = `translate3d(${e.clientX + 16}px, ${e.clientY + 16}px, 0)`;
+        };
+        (o.querySelectorAll(".product-marquee__card").forEach((e) => {
+          (e.addEventListener("pointerenter", (n) => {
+            ((r.textContent = e.dataset.productName ?? ""),
+              r.classList.add("is-visible"),
+              t(n));
+          }),
+            e.addEventListener("pointermove", t),
+            e.addEventListener("pointerleave", () => {
+              r.classList.remove("is-visible");
+            }));
+        }),
+          o.addEventListener("pointerleave", () => {
+            r.classList.remove("is-visible");
+          }));
+      }
+      if (o && s && !q) {
+        let t = 0,
+          e = performance.now(),
+          n = 32,
+          c = 32,
+          l = s.scrollWidth / 2,
+          i = 0,
+          a = !0;
+        const v = 32,
+          f = 11,
+          h = () => {
+            l = s.scrollWidth / 2;
+          };
+        (o.addEventListener("pointerenter", () => {
+          c = f;
+        }),
+          o.addEventListener("pointerleave", () => {
+            c = v;
+          }));
+        const m = () => {
+          i && (window.cancelAnimationFrame(i), (i = 0));
+        },
+          u = (d) => {
+            if (!a || document.hidden) {
+              m();
+              return;
+            }
+            const L = Math.min(d - e, 32) / 1e3;
+            ((e = d),
+              (n += (c - n) * 0.08),
+              (t -= n * L),
+              Math.abs(t) >= l && (t += l),
+              (s.style.transform = `translate3d(${t}px, 0, 0)`),
+              (i = window.requestAnimationFrame(u)));
+          },
+          p = () => {
+            !i &&
+              a &&
+              !document.hidden &&
+              ((e = performance.now()),
+                (i = window.requestAnimationFrame(u)));
+          },
+          w = new IntersectionObserver(
+            (d) => {
+              ((a = d[0]?.isIntersecting ?? !0), a ? p() : m());
+            },
+            { threshold: 0.01 },
+          ),
+          b = new ResizeObserver(h);
+        (w.observe(o),
+          b.observe(s),
+          document.addEventListener("visibilitychange", () => {
+            document.hidden ? m() : p();
+          }),
+          p());
+      }
+    </script>
+    <section id="nosotros"
+      class="bg-[#F4F6F8] px-8 pb-16 pt-10 text-brand sm:px-12 sm:pb-20 sm:pt-12 md:px-16 lg:px-20 lg:pb-24 lg:pt-14 xl:px-28"
+      data-astro-cid-seynovzj="">
+      <div class="mx-auto w-full max-w-[112rem]" data-astro-cid-seynovzj="">
+        <div class="value-header" data-astro-cid-seynovzj="">
+          <h2 class="section-title value-title" data-astro-cid-seynovzj="">
+            En JIMEAGROS te ofrecemos mucho más que solo productos
+          </h2>
+          <p class="section-lead value-copy" data-astro-cid-seynovzj="">
+            Trabajamos con un enfoque integral que se basa en entender,
+            analizar y tomar decisiones adecuadas para cada cultivo.
+          </p>
+        </div>
+        <div class="value-grid mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:mt-14 lg:grid-cols-4 lg:gap-6"
+          data-astro-cid-seynovzj="">
+          <article class="value-card" data-astro-cid-seynovzj="">
+            <img src="assets/icons/values/diagnostico.svg" alt="" class="value-card__icon" loading="lazy"
+              decoding="async" data-astro-cid-seynovzj="" />
+            <div data-astro-cid-seynovzj="">
+              <h3 class="card-title uppercase" data-astro-cid-seynovzj="">
+                Diagnóstico en campo
+              </h3>
+              <p class="card-body mt-3 font-sans" data-astro-cid-seynovzj="">
+                Evaluamos el cultivo directamente para entender sus
+                necesidades reales.
+              </p>
+            </div>
+          </article>
+          <article class="value-card" data-astro-cid-seynovzj="">
+            <img src="assets/icons/values/analisis.svg" alt="" class="value-card__icon" loading="lazy" decoding="async"
+              data-astro-cid-seynovzj="" />
+            <div data-astro-cid-seynovzj="">
+              <h3 class="card-title uppercase" data-astro-cid-seynovzj="">
+                Análisis y criterio técnico
+              </h3>
+              <p class="card-body mt-3 font-sans" data-astro-cid-seynovzj="">
+                Cada recomendación se define con análisis y conocimiento
+                agronómico aplicado.
+              </p>
+            </div>
+          </article>
+          <article class="value-card" data-astro-cid-seynovzj="">
+            <img src="assets/icons/values/calidad.svg" alt="" class="value-card__icon" loading="lazy" decoding="async"
+              data-astro-cid-seynovzj="" />
+            <div data-astro-cid-seynovzj="">
+              <h3 class="card-title uppercase" data-astro-cid-seynovzj="">
+                Soluciones de calidad
+              </h3>
+              <p class="card-body mt-3 font-sans" data-astro-cid-seynovzj="">
+                Trabajamos con productos de calidad orientados a responder con
+                eficacia.
+              </p>
+            </div>
+          </article>
+          <article class="value-card" data-astro-cid-seynovzj="">
+            <img src="assets/icons/values/acompanamiento.svg" alt="" class="value-card__icon" loading="lazy"
+              decoding="async" data-astro-cid-seynovzj="" />
+            <div data-astro-cid-seynovzj="">
+              <h3 class="card-title uppercase" data-astro-cid-seynovzj="">
+                Acompañamiento cercano
+              </h3>
+              <p class="card-body mt-3 font-sans" data-astro-cid-seynovzj="">
+                Damos seguimiento técnico para apoyar una mejor implementación
+                en campo.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="proceso" class="work-process bg-brand text-white" data-astro-cid-2gq7gwxd="">
+      <div class="work-process__inner" data-astro-cid-2gq7gwxd="">
+        <div class="work-process__intro" data-astro-cid-2gq7gwxd="">
+          <img src="assets/j-symbol.svg" alt="" class="work-process__symbol" loading="lazy" decoding="async"
+            aria-hidden="true" data-astro-cid-2gq7gwxd="" />
+          <div class="work-process__copy" data-astro-cid-2gq7gwxd="">
+            <h2 class="section-title work-process__title" data-astro-cid-2gq7gwxd="">
+              ¿Cómo trabajamos?
+            </h2>
+            <p class="section-lead work-process__lead" data-astro-cid-2gq7gwxd="">
+              Un proceso claro que nos permite pasar de la observación del
+              cultivo a acciones concretas aplicadas en campo.
+            </p>
+            <div class="work-process__actions" data-astro-cid-2gq7gwxd="">
+              <a href="construccion/index.html"
+                class="inline-flex min-h-12 items-center justify-center rounded-lg bg-white px-5 font-display text-[1rem] font-medium uppercase leading-none text-brand transition duration-200 ease-out hover:-translate-y-0.5 hover:bg-white/90 sm:min-h-[3.25rem] sm:rounded-[0.65rem] sm:px-6 sm:text-[1.12rem] md:min-h-14 md:px-7 md:text-[1.2rem] lg:min-h-12 lg:rounded-md lg:px-5 lg:text-base">Recibir
+                asesoría</a>
+            </div>
+          </div>
+        </div>
+        <ol class="work-process__timeline" aria-label="Proceso de trabajo" data-astro-cid-2gq7gwxd="">
+          <li class="work-process__step" style="--step-index: 0" data-astro-cid-2gq7gwxd="">
+            <div class="work-process__number" aria-hidden="true" data-astro-cid-2gq7gwxd="">
+              1
+            </div>
+            <div class="work-process__step-copy" data-astro-cid-2gq7gwxd="">
+              <h3 class="card-title" data-astro-cid-2gq7gwxd="">
+                Evaluación del cultivo
+              </h3>
+              <p class="card-body" data-astro-cid-2gq7gwxd="">
+                Observamos condiciones y necesidades reales.
+              </p>
+            </div>
+          </li>
+          <li class="work-process__step" style="--step-index: 1" data-astro-cid-2gq7gwxd="">
+            <div class="work-process__number" aria-hidden="true" data-astro-cid-2gq7gwxd="">
+              2
+            </div>
+            <div class="work-process__step-copy" data-astro-cid-2gq7gwxd="">
+              <h3 class="card-title" data-astro-cid-2gq7gwxd="">
+                Análisis técnico
+              </h3>
+              <p class="card-body" data-astro-cid-2gq7gwxd="">
+                Interpretamos la información del cultivo.
+              </p>
+            </div>
+          </li>
+          <li class="work-process__step" style="--step-index: 2" data-astro-cid-2gq7gwxd="">
+            <div class="work-process__number" aria-hidden="true" data-astro-cid-2gq7gwxd="">
+              3
+            </div>
+            <div class="work-process__step-copy" data-astro-cid-2gq7gwxd="">
+              <h3 class="card-title" data-astro-cid-2gq7gwxd="">
+                Definición de estrategia
+              </h3>
+              <p class="card-body" data-astro-cid-2gq7gwxd="">
+                Establecemos acciones según su contexto.
+              </p>
+            </div>
+          </li>
+          <li class="work-process__step" style="--step-index: 3" data-astro-cid-2gq7gwxd="">
+            <div class="work-process__number" aria-hidden="true" data-astro-cid-2gq7gwxd="">
+              4
+            </div>
+            <div class="work-process__step-copy" data-astro-cid-2gq7gwxd="">
+              <h3 class="card-title" data-astro-cid-2gq7gwxd="">
+                Selección de solución
+              </h3>
+              <p class="card-body" data-astro-cid-2gq7gwxd="">
+                Elegimos los productos adecuados.
+              </p>
+            </div>
+          </li>
+          <li class="work-process__step" style="--step-index: 4" data-astro-cid-2gq7gwxd="">
+            <div class="work-process__number" aria-hidden="true" data-astro-cid-2gq7gwxd="">
+              5
+            </div>
+            <div class="work-process__step-copy" data-astro-cid-2gq7gwxd="">
+              <h3 class="card-title" data-astro-cid-2gq7gwxd="">
+                Seguimiento en campo
+              </h3>
+              <p class="card-body" data-astro-cid-2gq7gwxd="">
+                Acompañamos la implementación.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+  <footer id="contacto" class="bg-[#0E2A42] px-5 py-10 text-white sm:px-8 md:px-10 lg:px-16 xl:px-24">
+    <div class="mx-auto grid w-full max-w-[112rem] gap-8 md:grid-cols-[minmax(0,1fr)_auto] md:items-start">
+      <div>
+        <a href="index.html" aria-label="Jimeagros inicio" class="inline-flex">
+          <img src="jimeagros_svg.svg" alt="Jimeagros" width="160" height="65" class="h-auto w-28 sm:w-32"
+            loading="lazy" decoding="async" />
+        </a>
+        <p class="mt-4 max-w-md text-xs font-medium leading-5 text-white/62 sm:text-sm">
+          Nutrición agrícola con evaluación en campo, criterio técnico y
+          acompañamiento para decisiones mejor sustentadas.
+        </p>
+      </div>
+      <nav aria-label="Navegación secundaria" class="flex flex-wrap gap-x-5 gap-y-3 md:justify-end">
+        <a href="index.html" class="text-sm font-medium leading-none text-white/66 transition-colors hover:text-white">
+          Inicio </a><a href="productos/index.html"
+          class="text-sm font-medium leading-none text-white/66 transition-colors hover:text-white">
+          Productos </a><a href="nosotros/index.html"
+          class="text-sm font-medium leading-none text-white/66 transition-colors hover:text-white">
+          Nosotros </a><a href="contacto/index.html"
+          class="text-sm font-medium leading-none text-white/66 transition-colors hover:text-white">
+          Ubicación y Contacto
+        </a>
+      </nav>
+    </div>
+    <div
+      class="mx-auto mt-8 flex w-full max-w-[112rem] flex-col gap-2 border-t border-white/12 pt-5 text-xs font-medium text-white/48 sm:flex-row sm:items-center sm:justify-between">
+      <p>© 2026 Jimeagros. Todos los derechos reservados.</p>
+      <p></p>
+    </div>
+  </footer>
+</body>
+
+</html>
